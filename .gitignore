@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Reboot CLI state + sidecar
+.rbt/
+.rbt-state/
+
+# Reboot codegen output — regenerate with `uv run rbt generate`
+backend/api/
+web/api/
+
+# Node
+web/node_modules/
+
+# Build output — regenerate with `cd web && npm run build`
+web/dist/
+
+# OS / editor detritus
+.DS_Store
+*.swp
